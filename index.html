@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <!-- Linking CSS  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h2>Calculator</h2>
+        <input type="text" id="display" placeholder="Enter Your Number" disabled>
+        <div class="buttons">
+            <button class="btn" onclick="clearDisplay()">C</button>
+            <button class="btn" onclick="deleteChar()">⌫</button>
+            <button class="btn" onclick="appendChar('/')" >÷</button>
+            <button class="btn" onclick="appendChar('*')">x</button>
+
+            <button class="btn" onclick="appendChar('7')">7</button>
+            <button class="btn" onclick="appendChar('8')">8</button>
+            <button class="btn" onclick="appendChar('9')">9</button>
+            <button class="btn" onclick="appendChar('-')">-</button>
+
+            <button class="btn" onclick="appendChar('4')">4</button>
+            <button class="btn" onclick="appendChar('5')">5</button>
+            <button class="btn" onclick="appendChar('6')">6</button>
+            <button class="btn" onclick="appendChar('+')">+</button>
+
+            <button class="btn" onclick="appendChar('1')">1</button>
+            <button class="btn" onclick="appendChar('2')">2</button>
+            <button class="btn" onclick="appendChar('3')">3</button>
+            <button id="btn-equal" onclick="calculate()">=</button>
+
+            <button class="zero" onclick="appendChar('0')">0</button>
+            <button class="btn" onclick="appendChar('.')">.</button>
+        </div>
+    </div>
+     <!-- Linking JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
